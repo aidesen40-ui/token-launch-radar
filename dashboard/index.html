@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="sweep" aria-hidden="true"></span><div><h1>Launch Radar</h1><p>Token launch radar &middot; every pre-token protocol, ranked by what the snapshot itself implies it is worth</p></div></div>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+<nav class="tabs wrap" aria-label="Views">
+  <a href="#/" data-view="board">Board</a>
+  <a href="#/live" data-view="live">Live comparables</a>
+  <a href="#/model" data-view="model">How the model works</a>
+</nav>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="wrap foot">
+  <p>Snapshot: DefiLlama protocols, sealed <span id="asof"></span>. Values are implied by the snapshot's own figures (TVL, 7-day change, age with no token) — not prices, not advice. Protocols on this board record no token in the snapshot; that is not a promise that one will launch.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
